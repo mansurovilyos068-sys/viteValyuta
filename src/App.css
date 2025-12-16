@@ -1,0 +1,35 @@
+.card {
+  width: 340px;
+  background: white;
+  padding: 25px;
+  margin: 150px auto;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.2);
+  text-align: center;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+input, select {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+}
+
+.swap {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.swap:hover {
+  background: #4338ca;
+}
